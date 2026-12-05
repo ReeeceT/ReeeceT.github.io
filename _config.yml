@@ -4,6 +4,5 @@ description: A compilation of different materials for teaching Java in the conte
 plugins:
 - jekyll-remote-theme
 
-# theme: jekyll-theme-minimal
-remote_theme: pages-themes/architect@v0.2.0
+remote_theme: daattali/beautiful-jekyll@6.0.1
 
