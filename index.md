@@ -1,3 +1,4 @@
+# **Sections**
 # **Section 0 - Software Tools**
 ## [VSCode IDE](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/vscode-basics.html)
    #### **Knowledge goals**
