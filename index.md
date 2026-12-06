@@ -1,4 +1,9 @@
-# **Sections**
+
+---
+layout: page
+title: Sections
+---
+
 # **[Section 0 - Software Tools](https://reeecet.github.io/Sections/Section0.html)**
 
 ## [Introduction to Git and Github](https://www.w3schools.com/git/git\_intro.asp)
