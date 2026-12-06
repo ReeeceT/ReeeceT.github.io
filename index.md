@@ -1,8 +1,7 @@
 ---
 layout: home
 title: Sections
-author: Reece T.
-author: William H.
+author: Reece, William
 ---
 
 # **[Section 0 - Software Tools](https://reeecet.github.io/Sections/Section0.html)**
