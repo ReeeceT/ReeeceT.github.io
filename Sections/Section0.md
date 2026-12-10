@@ -1,3 +1,9 @@
+---
+layout: page
+title: Section 0
+author: Reece
+---
+
 ## [VSCode IDE](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/vscode-basics.html)
 
 ## [Introduction to Git and Github](https://www.w3schools.com/git/git\_intro.asp)
