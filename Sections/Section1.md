@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Section 0
+title: Section 1
 ---
 
 ## [Java Fundamentals](https://frcsoftware.org/learning-course/stage0/java-fundamentals/)
