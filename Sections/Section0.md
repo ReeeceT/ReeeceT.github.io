@@ -3,6 +3,8 @@ layout: page
 title: Section 0
 author: Reece
 ---
+# **What is an IDE?**
+An IDE is...
 
 ## [VSCode IDE](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/vscode-basics.html)
 
