@@ -1,9 +1,12 @@
-[Java Fundamentals](https://frcsoftware.org/learning-course/stage0/java-fundamentals/)
+---
+layout: page
+title: Section 0
+---
 
-[Debugging](https://frcsoftware.org/learning-course/stage0/debugging/)
+## [Java Fundamentals](https://frcsoftware.org/learning-course/stage0/java-fundamentals/)
 
-LinkToLesson3
--------------
+## [Debugging](https://frcsoftware.org/learning-course/stage0/debugging/)
 
-LinkToLesson4
--------------
+## LinkToLesson3
+
+## LinkToLesson4
