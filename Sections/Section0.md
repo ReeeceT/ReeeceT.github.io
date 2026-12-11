@@ -1,8 +1,9 @@
 ---
 layout: page
 title: Section 0
-author: Reece
+permalink: //
 ---
+
 # **What is an IDE?**
 An IDE is...
 
