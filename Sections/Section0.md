@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Section 0
-permalink: 
+permalink: /
 ---
 
 # **What is an IDE?**
